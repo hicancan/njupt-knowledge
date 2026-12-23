@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 node_modules/
 build-media/
+
+# Internal repository maintenance notes.
+/AGENTS.md
